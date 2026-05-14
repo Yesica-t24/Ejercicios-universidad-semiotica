@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Ejemplos javascript</h2>
+    <button>Cambiar texto</button>
+
+    <!--cambiar imagen al hacer click sobre la imagen-->
+    <div m-4>
+        <img src="img/mine1.png" alt="Minecraft">
+
+    </div>
+
+    <!--Ingresar el texto-->
+    <input type="text" id="texto" placeholder="Escribe algo">
+    <button onclick="mostrartexto()">Mostrar</button>
+    <p id="resultado"></p>
+
+    <div>
+    <form action="get">
+        Usuario:
+        <input type="text" name="Usuario" id="Usuario" maxlength="15" required>
+        <br>
+        Email: 
+        <input type="email" name="email" id="email" required>
+        <br>
+        Rango de edad:
+        <input type="range" name="edad" id="edad" min="0" max="99" step="20" value="20">
+        <output id="range">0 a 20</output>
+        <input type="button" name="enviar" id="enviar" value="Ingresar">
+        
+    </form>
+    </div>
+
+
+
+
+    <!--se integra archivo de javascript-->
+    <script src="index.js"></script>
+    
+</body>
+</html>
